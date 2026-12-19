@@ -318,22 +318,21 @@ hr { border: none; border-top: 1px solid var(--border-subtle); margin: 2.5em 0; 
    HERO / PAGE HEADER
    =================================================================== */
 .page__hero--overlay {
-  min-height: 50vh;
+  /* Banner art is 1500x500 (3:1). Section height follows the image width,
+     so the banner is never cropped or stretched. */
+  aspect-ratio: 3 / 1;
+  min-height: 0 !important;
   display: flex;
   align-items: center;
   position: relative;
   background-size: cover !important;
-  background-position: center !important;
+  background-position: center bottom !important;
+  background-repeat: no-repeat !important;
 }
 
-/* Gradient fade into abyss */
+/* No fade: the banner's plaque sits at the bottom edge and must stay visible */
 .page__hero--overlay::after {
-  content: '';
-  position: absolute;
-  bottom: 0; left: 0; right: 0;
-  height: 140px;
-  background: linear-gradient(transparent, var(--abyss));
-  pointer-events: none;
+  content: none;
 }
 
 .page__hero--overlay .page__title {
@@ -352,12 +351,19 @@ hr { border: none; border-top: 1px solid var(--border-subtle); margin: 2.5em 0; 
 }
 
 .short-header .page__hero--overlay {
-  min-height: 200px !important;
+  aspect-ratio: 3 / 1;
+  min-height: 0 !important;
   height: auto;
 }
 .short-header .page__hero--overlay .wrapper {
-  padding-top: 80px;
-  padding-bottom: 60px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Small screens: shrink hero text so the 3:1 banner doesn't get stretched by it */
+@media (max-width: 700px) {
+  .page__hero--overlay .page__title { font-size: 1.5em !important; }
+  .page__hero--overlay .page__lead { font-size: 0.9em; }
 }
 
 

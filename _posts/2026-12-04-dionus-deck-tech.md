@@ -55,7 +55,7 @@ excerpt: ""  # Required for GNews — fill this in before publishing to Google N
 
 This might be the easiest deck tech I ever write. [[Dionus, Elvish Archdruid]] is so simple to pilot - and fun to boot! On top of that, I believe this Elf Tribal deck is the strongest mono-green commander in cPDH.
 
-{% include card-grid.html cards="Dionus, Elvish Archdruid" %}
+{% include card-grid.html cards="Dionus Elvish Archdruid" %}
 
 ## Summary
 

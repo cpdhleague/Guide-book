@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/Kf0JuzFBxpo.jpg  
 header:
-  overlay_image: /assets/images/Kf0JuzFBxpo.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/Kf0JuzFBxpo.jpg
 excerpt: "The four best decks clash for Jalapeno Paupers Commander of the Year."

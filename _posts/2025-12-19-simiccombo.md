@@ -16,7 +16,7 @@ tags:
   - Community
 image: /assets/images/53K8XJ0zF2o.jpg
 header:
-  overlay_image: /assets/images/53K8XJ0zF2o.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/53K8XJ0zF2o.jpg
 excerpt: "New video content! Check out our discussion on the top decks in the competitive meta."

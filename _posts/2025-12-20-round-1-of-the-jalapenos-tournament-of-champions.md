@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/k2P0tAjn7V8.jpg
 header:
-  overlay_image: /assets/images/k2P0tAjn7V8.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/k2P0tAjn7V8.jpg
 excerpt: "The PDH Tournament of Champions has officially begun! Don't miss Round 1!"

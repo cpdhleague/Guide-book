@@ -11,6 +11,9 @@ gnews: false
 categories:
   - Opinion
 excerpt: "The Stax archetype IS NOT named for Smokestack. Let’s explore the history of the archetype and what it actually looks like in cPDH."
+header:
+  overlay_image: /assets/images/class-of-26-header.png
+  overlay_filter: 0.5
 ---
 
 **By Clay and FyndhornBrownie**

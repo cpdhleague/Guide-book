@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/O-qLeW69naw.jpg
 header:
-  overlay_image: /assets/images/O-qLeW69naw.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/O-qLeW69naw.jpg
 excerpt: "Chaos reigns as the Jalapeno crew unleashes wild, new PDH decks."

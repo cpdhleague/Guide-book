@@ -13,7 +13,7 @@ categories:
 tags:
   - Community
 header:
-  overlay_image: /assets/images/PjTcVBDKpcM.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/PjTcVBDKpcM.jpg
 excerpt: "Level up your game with Jalapeno Paupers' latest strategy discussion."

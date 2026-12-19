@@ -15,7 +15,7 @@ tags:
   - Community
 image: /assets/images/longshottech.png
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/longshottech.png
 excerpt: "Can Longshot burn the table to the ground before they stop me? A guide to the degenerate gambling of Avatar's Rebel Archer."

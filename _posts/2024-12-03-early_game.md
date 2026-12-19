@@ -5,6 +5,8 @@ layout: splash
 classes: wide
 permalink: /early_game/
 header:
+  overlay_image: /assets/images/class-of-26-header.png
+  overlay_filter: 0.5
   teaser: /assets/images/cpdh.phg
 excerpt: "Adam breaks down how to navigate and think about the Early Game."
 front_page: true

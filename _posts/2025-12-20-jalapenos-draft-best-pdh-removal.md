@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/UjsSeWJrrQQ.jpg
 header:
-  overlay_image: /assets/images/UjsSeWJrrQQ.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/UjsSeWJrrQQ.jpg
 excerpt: "See which common removal spells reign supreme in Pauper Commander!"

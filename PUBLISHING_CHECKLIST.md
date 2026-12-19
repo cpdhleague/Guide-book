@@ -69,7 +69,7 @@ Delete sections that don't apply (e.g. skip the GNews section if gnews: false).
 
 ### header.overlay_image
 - [ ] The large banner at the top of the article page
-- [ ] For most guide articles use the standard banner: `/assets/images/header2025-1.png`
+- [ ] For most guide articles use the standard banner: `/assets/images/class-of-26-header.png`
 - [ ] Should be wide (1200px+) and high resolution
 
 ### header.overlay_filter

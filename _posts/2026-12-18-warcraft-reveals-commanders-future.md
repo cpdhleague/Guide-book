@@ -1,13 +1,12 @@
 ---
 # DRAFT: remove the "published: false" line when this is ready to go live.
 published: false
-title: "PDH Gets a Shout Out from Tomer Abramovici"
+title: "PDH Gets an MTG Goldfish Shout Out"
 date: 2026-12-18
 layout: splash
 classes: wide
 front_page: true
 creator: guide
-author: ginger
 hidden: false
 archive_only: false
 gnews: false
@@ -17,7 +16,7 @@ tags:
   - Community
 image: /assets/images/JcwE4WuOAUQ.jpg
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/JcwE4WuOAUQ.jpg
 excerpt: ""  # TODO: one line

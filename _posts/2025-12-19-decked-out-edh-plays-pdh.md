@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/nGpK-GfwWRI.jpg
 header:
-  overlay_image: /assets/images/nGpK-GfwWRI.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/nGpK-GfwWRI.jpg
 excerpt: "Decked Out EDH throws down with an epic four-player battle in Pauper Commander!"

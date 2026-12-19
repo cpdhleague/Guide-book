@@ -3,7 +3,7 @@ title: " "
 layout: splash
 permalink: /
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.0
   title: " "
   excerpt: " "

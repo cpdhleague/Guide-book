@@ -198,8 +198,8 @@ header:
   # OVERLAY IMAGE
   # The large banner displayed at the top of the article page itself.
   # Should be wide and high resolution (1200px+ wide recommended).
-  # For most guide articles use the standard banner: header2025-1.png
-  overlay_image: /assets/images/header2025-1.png
+  # For most guide articles use the standard banner: class-of-26-header.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5    # Darkness of the overlay (0.0 = none, 1.0 = black)
 
   # TEASER

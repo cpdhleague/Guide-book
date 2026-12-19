@@ -3,7 +3,7 @@ title: "Methodology & Data"
 layout: splash
 permalink: /meta/methodology/
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
 excerpt: "Understanding how we calculate ratings and access to our raw data."
 ---

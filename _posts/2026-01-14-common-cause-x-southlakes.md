@@ -15,7 +15,7 @@ tags:
   - Interview
 image: /assets/images/south_article_thumbnail.jpg
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/south_article_thumbnail.jpg
 excerpt: "It’s not every day you see Akiri, Fearless Voyager winning at the PDH table. I sat down with SouthLakes to discuss his Common Cause X victory."

@@ -14,7 +14,7 @@ tags:
   - Community
 image: /assets/images/UH4xty3w6EQ.jpg
 header:
-  overlay_image: /assets/images/UH4xty3w6EQ.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/UH4xty3w6EQ.jpg
 excerpt: "Cardmarket embraces Pauper Commander, showcasing the format to the world."

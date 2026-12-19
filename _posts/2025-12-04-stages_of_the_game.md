@@ -12,6 +12,9 @@ gnews: false
 categories:
   - Game Guides
 excerpt: "Turn 0 is a very unique and important space in the game... it is the only space where the 90-minute time limit isn’t applied to your actions."
+header:
+  overlay_image: /assets/images/class-of-26-header.png
+  overlay_filter: 0.5
 ---
 
 **By Adam**

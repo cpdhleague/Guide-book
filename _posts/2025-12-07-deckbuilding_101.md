@@ -12,6 +12,9 @@ gnews: false
 categories:
   - Game Guides
 excerpt: "Is focusing on the win condition the best way to build a competitive deck? Let's take a deeper dive into the minds of our Champions to find out."
+header:
+  overlay_image: /assets/images/class-of-26-header.png
+  overlay_filter: 0.5
 ---
 
 **By Adam**

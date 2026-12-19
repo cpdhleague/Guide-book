@@ -4,7 +4,7 @@ layout: splash
 permalink: /articles/
 classes: short-header wide
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   title: "Articles & Guides"
   excerpt: "Deep dives, deck techs, and tournament reports from the cPDH community."

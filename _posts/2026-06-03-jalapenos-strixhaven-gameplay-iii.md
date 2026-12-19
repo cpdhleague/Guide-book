@@ -13,7 +13,7 @@ categories:
   - Videos
 image: /assets/images/AFOhVK4_DeQ.jpg
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/AFOhVK4_DeQ.jpg
 excerpt: "Round 3 of Strixhaven Gameplay from the Jalapenos!"  # Required for GNews — fill this in before publishing to Google News

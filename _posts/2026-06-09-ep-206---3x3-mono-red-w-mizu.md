@@ -13,7 +13,7 @@ categories:
   - Podcast
 image: /assets/images/pdhpod.png
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/pdhpod.png
 excerpt: ""  # Required for GNews — fill this in before publishing to Google News

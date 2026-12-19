@@ -13,7 +13,7 @@ categories:
 tags:
   - Community
 header:
-  overlay_image: /assets/images/Z4eQMGRYxC8.jpg
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/Z4eQMGRYxC8.jpg
 excerpt: "Jalapeno Paupers tests cutting-edge cPDH decks featuring new Avatar Commanders!"

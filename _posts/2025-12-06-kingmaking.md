@@ -11,6 +11,9 @@ gnews: false
 categories:
   - Opinion
 excerpt: "Playing a competitive variant of a casual, multiplayer game doesn’t fully eliminate the common social pitfalls. Let's discuss Kingmaking and Spite Plays."
+header:
+  overlay_image: /assets/images/class-of-26-header.png
+  overlay_filter: 0.5
 ---
 
 **By Clay and Puzzlebox**

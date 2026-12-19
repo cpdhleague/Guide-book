@@ -39,7 +39,7 @@ gnews: false
 image: https://i.ytimg.com/vi/x0qoZ6JzlrA/maxresdefault.jpg
 
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: https://i.ytimg.com/vi/x0qoZ6JzlrA/maxresdefault.jpg
 

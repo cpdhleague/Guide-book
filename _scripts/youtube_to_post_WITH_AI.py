@@ -221,7 +221,7 @@ categories:
   - {post_category}
 image: /assets/images/{image_filename}
 header:
-  overlay_image: /assets/images/header2025-1.png
+  overlay_image: /assets/images/class-of-26-header.png
   overlay_filter: 0.5
   teaser: /assets/images/{image_filename}
 excerpt: "{excerpt_text.replace('"', '\\"')}"

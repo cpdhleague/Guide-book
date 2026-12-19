@@ -71,21 +71,21 @@ header:
       </thead>
       <tbody>
     <tr>
-        <td><a href="https://moxfield.com/decks/KobT3ueRZU2oJgzB65IAag" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Shao Jun</td>
-        <td>Autumn PDH Tournament</td>
-        <td>Ginger Persolus</td>
-        <td>Izzet</td>
-        <td>Midrange</td>
-        <td data-sort=20261114>2026-11-14</td>
-    </tr>
-    <tr>
         <td><a href="https://moxfield.com/decks/VsGjxo_HV0SlOCG9vw_a7Q" target="_blank" class="btn-decklist">View</a></td>
-        <td>Longshot, Rebel Bowman</td>
+        <td>👑 Longshot, Rebel Bowman</td>
         <td>Autumn PDH Tournament</td>
         <td>4ngry4r4b</td>
         <td>Red</td>
         <td>Combo</td>
+        <td data-sort=20261114>2026-11-14</td>
+    </tr>
+        <tr>
+        <td><a href="https://moxfield.com/decks/KobT3ueRZU2oJgzB65IAag" target="_blank" class="btn-decklist">View</a></td>
+        <td>Shao Jun</td>
+        <td>Autumn PDH Tournament</td>
+        <td>Ginger Persolus</td>
+        <td>Izzet</td>
+        <td>Midrange</td>
         <td data-sort=20261114>2026-11-14</td>
     </tr>
     <tr>

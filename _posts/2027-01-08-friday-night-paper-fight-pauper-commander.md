@@ -1,6 +1,5 @@
 ---
-# DRAFT: remove the "published: false" line when this is ready to go live.
-published: false
+
 title: "Friday Night Paper Fight - Pauper Commander"
 date: 2027-01-08
 layout: splash

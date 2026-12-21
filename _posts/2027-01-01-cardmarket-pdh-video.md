@@ -1,6 +1,5 @@
 ---
-# DRAFT: remove the "published: false" line when this is ready to go live.
-published: false
+
 title: "CardMarket plays more PDH"
 date: 2027-01-01
 layout: splash

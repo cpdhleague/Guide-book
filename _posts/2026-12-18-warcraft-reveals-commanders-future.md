@@ -1,6 +1,5 @@
 ---
 # DRAFT: remove the "published: false" line when this is ready to go live.
-published: false
 title: "PDH Gets an MTG Goldfish Shout Out"
 date: 2026-12-18
 layout: splash

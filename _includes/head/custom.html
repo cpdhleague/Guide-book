@@ -452,6 +452,25 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<!-- Hero banner: section takes the exact shape of whatever banner image the page uses.
+     CSS falls back to --hero-ratio (main.scss) until the image reports its size. -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var hero = document.querySelector('.page__hero--overlay');
+  if (!hero) return;
+  var urls = (getComputedStyle(hero).backgroundImage.match(/url\((?:"|')?[^"')]+(?:"|')?\)/g) || []);
+  if (!urls.length) return;
+  var src = urls[urls.length - 1].replace(/^url\((?:"|')?/, '').replace(/(?:"|')?\)$/, '');
+  var img = new Image();
+  img.onload = function() {
+    if (img.naturalWidth && img.naturalHeight) {
+      hero.style.setProperty('--hero-ratio', img.naturalWidth + ' / ' + img.naturalHeight);
+    }
+  };
+  img.src = src;
+});
+</script>
+
 <!-- Link usage tracking — see _includes/click-tracking.html -->
 {% include click-tracking.html %}
 

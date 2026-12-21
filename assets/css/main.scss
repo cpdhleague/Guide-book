@@ -318,15 +318,18 @@ hr { border: none; border-top: 1px solid var(--border-subtle); margin: 2.5em 0; 
    HERO / PAGE HEADER
    =================================================================== */
 .page__hero--overlay {
-  /* Banner art is 1500x500 (3:1). Section height follows the image width,
-     so the banner is never cropped or stretched. */
-  aspect-ratio: 3 / 1;
+  /* Section takes the banner image's exact shape automatically (script in
+     _includes/head/custom.html sets --hero-ratio from the image's real size).
+     The value below is only the fallback used until the image loads. */
+  --hero-ratio: 1500 / 398;
+  aspect-ratio: var(--hero-ratio);
   min-height: 0 !important;
+  padding: 0 !important;
   display: flex;
   align-items: center;
   position: relative;
-  background-size: cover !important;
-  background-position: center bottom !important;
+  background-size: 100% 100% !important;   /* exact fit: no zoom, no crop */
+  background-position: center !important;
   background-repeat: no-repeat !important;
 }
 
@@ -351,7 +354,7 @@ hr { border: none; border-top: 1px solid var(--border-subtle); margin: 2.5em 0; 
 }
 
 .short-header .page__hero--overlay {
-  aspect-ratio: 3 / 1;
+  aspect-ratio: var(--hero-ratio);
   min-height: 0 !important;
   height: auto;
 }
@@ -360,7 +363,7 @@ hr { border: none; border-top: 1px solid var(--border-subtle); margin: 2.5em 0; 
   padding-bottom: 0;
 }
 
-/* Small screens: shrink hero text so the 3:1 banner doesn't get stretched by it */
+/* Small screens: shrink hero text so the banner doesn't get stretched by it */
 @media (max-width: 700px) {
   .page__hero--overlay .page__title { font-size: 1.5em !important; }
   .page__hero--overlay .page__lead { font-size: 0.9em; }

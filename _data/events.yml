@@ -17,7 +17,7 @@
   link: "https://topdeck.gg/event/cloudy-commons-cup-iv"
   description: "One of the best in-person PDH events in the country, only in Minneapolis. Win a Kaladesh Invention Lotus Petal!"
 
-- title: "Summer's End Jam"
+- title: ".guide: Summer's End Jam"
   date: 2026-07-25
   location: "cPDH.guide Discord Server"
   online: true
@@ -45,26 +45,45 @@
   link: "https://topdeck.gg/event/hudson-valley-pauperedh-1k-copy"
   description: "Sponsored by: Boardgame Bounty Hunters & Newburgh Brewing Co."
 
-- title: "Wanderer's TryHards Brawl"
+- title: ".guide: Tryhard Brawl"
   date: 2026-09-19
   location: "CPDH.guide Discord Server"
   online: true
   link: "https://topdeck.gg/event/pdh-triple-threat"
   description: "A competitive event run as part of the year-long Wanderer's PDH League"
 
-- title: "Wanderer's Commander Clash 2026"
+- title: "PDH Class of '26"
   date: 2026-12-12
   location: "CPDH.guide Discord Server"
   online: true
   link: "https://topdeck.gg/event/pdh-commander-clash-2026"
   description: "A meta mixup event: each commander must have seen its first printing in 2026."
 
-- title: "Wanderer's PDH League Finals - Year 2"
+- title: "Wanderer's League Season II: Invitational"
   date: 2027-01-16
   location: "CPDH.guide Discord Server"
   online: true
   link: "https://topdeck.gg/event/wanderers-pdh-league-finals-year-2"
   description: "By invitation only. The top 16 performers from Wanderer's PDH League Year 2 (2026) will be invited to compete for cash prizes, trophies, and glory."
+
+- title: "Jalapeño Paupers January Fight Night"
+  date: 2027-01-10
+  location: "Jalapeño Paupers Discord Server"
+  online: true
+  description: "PDH games for Jalapeño Paupers patrons ($5+). Starts 5:00 PM MST."
+
+- title: "Burn Book Brawl II"
+  date: 2027-01-24
+  location: "Burn Book Discord Server"
+  online: true
+  link: "https://topdeck.gg/event/burn-book-brawl-ii-a-pauper-cedh-tournament"
+  description: "Pauper cEDH tournament run by Mean Girls MTG on Convoke. $30 entry, webcam required, Swiss rounds into a top cut. Starts 1:00 PM ET."
+
+- title: "Jalapeño Paupers January Fight Night"
+  date: 2027-01-30
+  location: "Jalapeño Paupers Discord Server"
+  online: true
+  description: "PDH games for Jalapeño Paupers patrons ($5+). Starts 5:00 PM MST."
 
 - title: "Rule Break Month Event - Creatures on the Back"
   date: 2027-01-09
@@ -143,7 +162,7 @@
   link: "https://topdeck.gg/event/wanderers-pdh-league-tournament-series-qualifier-vii"
   description: "Season 3 qualifier. The winner earns a seat at the Wanderer's League Invitational Finals. Starts 9:00 AM US Central. Details on Topdeck.gg."
 
-- title: "Wanderer's Commander Clash 2027 - Qualifier VIII"
+- title: "PDH Class of '27 - Qualifier VIII"
   date: 2027-12-11
   location: "CPDH.guide Discord Server"
   online: true
@@ -157,7 +176,7 @@
   link: ""
   description: "Free Rule Break Month event. Starts 9:00 AM US Central. Details on Topdeck.gg."
 
-- title: "Wanderer's PDH League - Season 3 Finals"
+- title: "Wanderer's League Season III: Invitational"
   date: 2028-01-15
   location: "CPDH.guide Discord Server"
   online: true

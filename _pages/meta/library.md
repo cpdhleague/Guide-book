@@ -73,7 +73,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/VsGjxo_HV0SlOCG9vw_a7Q" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Longshot, Rebel Bowman</td>
-        <td>Autumn PDH Tournament</td>
+        <td>.guide: Autumn Jam</td>
         <td>4ngry4r4b</td>
         <td>Red</td>
         <td>Combo</td>
@@ -82,7 +82,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/KobT3ueRZU2oJgzB65IAag" target="_blank" class="btn-decklist">View</a></td>
         <td>Shao Jun</td>
-        <td>Autumn PDH Tournament</td>
+        <td>.guide: Autumn Jam</td>
         <td>Ginger Persolus</td>
         <td>Izzet</td>
         <td>Midrange</td>
@@ -91,7 +91,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/gWHQ0tAEJki1Shyrakn0cg" target="_blank" class="btn-decklist">View</a></td>
         <td>Worf, Honor-Bound Warrior</td>
-        <td>Autumn PDH Tournament</td>
+        <td>.guide: Autumn Jam</td>
         <td>Levin</td>
         <td>Boros</td>
         <td>Voltron</td>
@@ -100,7 +100,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/fv6eFzNu-UqtYZbdpFcOkQ" target="_blank" class="btn-decklist">View</a></td>
         <td>Araumi of the Dead Tide</td>
-        <td>Autumn PDH Tournament</td>
+        <td>.guide: Autumn Jam</td>
         <td>Alkadron</td>
         <td>Dimir</td>
         <td>Midrange</td>
@@ -145,7 +145,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/yN3MTRw0DEqUtxLO6oktHA" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Dionus, Elvish Archdruid</td>
-        <td>Tryhard Brawl</td>
+        <td>.guide: Tryhard Brawl</td>
         <td>Fies</td>
         <td>Green</td>
         <td>Aggro</td>
@@ -154,7 +154,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/PkQNuMRXPESjlT08kVyORQ" target="_blank" class="btn-decklist">View</a></td>
         <td>Vohar, Vodalian Desecrator</td>
-        <td>Tryhard Brawl</td>
+        <td>.guide: Tryhard Brawl</td>
         <td>southlakesvibes</td>
         <td>Dimir</td>
         <td>Combo</td>
@@ -163,7 +163,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/bClpiKV4pEWF1nVlL--J5Q" target="_blank" class="btn-decklist">View</a></td>
         <td>Moritte of the Frost</td>
-        <td>Tryhard Brawl</td>
+        <td>.guide: Tryhard Brawl</td>
         <td>Dukeslayer</td>
         <td>Simic</td>
         <td>Combo</td>
@@ -172,7 +172,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/M1ha8GQAe0eiSqxWu38nKA" target="_blank" class="btn-decklist">View</a></td>
         <td>Esior, Wardwing Familiar // Keleth, Sunmane Familiar</td>
-        <td>Tryhard Brawl</td>
+        <td>.guide: Tryhard Brawl</td>
         <td>Alkadron</td>
         <td>Azorius</td>
         <td>Voltron</td>
@@ -253,7 +253,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/kCGgAffojX-eU3Un5lgfuA" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Disciple of Deceit</td>
-        <td>CPDH: Signet Showdown</td>
+        <td>Cloudy Commons: Signet Showdown</td>
         <td>Jeff Rieck</td>
         <td>Dimir</td>
         <td>Combo</td>
@@ -262,7 +262,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/UJzmg8I6wkiAOzk2seKx7g" target="_blank" class="btn-decklist">View</a></td>
         <td>Erinis, Gloom Stalker // Street Urchin</td>
-        <td>CPDH: Signet Showdown</td>
+        <td>Cloudy Commons: Signet Showdown</td>
         <td>GrahamPro</td>
         <td>Gruul</td>
         <td>Control</td>
@@ -271,7 +271,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/pCGgAShQAXaJV9vgeFIFOw" target="_blank" class="btn-decklist">View</a></td>
         <td>Gut, True Soul Zealot // Inspiring Leader</td>
-        <td>CPDH: Signet Showdown</td>
+        <td>Cloudy Commons: Signet Showdown</td>
         <td>Fearthainne</td>
         <td>Boros</td>
         <td>Aggro</td>
@@ -280,7 +280,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/5qbctoeHqE-mbyI96nbk1w" target="_blank" class="btn-decklist">View</a></td>
         <td>Third Path Iconoclast</td>
-        <td>CPDH: Signet Showdown</td>
+        <td>Cloudy Commons: Signet Showdown</td>
         <td>Matt M</td>
         <td>Izzet</td>
         <td>Midrange</td>
@@ -289,7 +289,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/dtbBBGSxbUWGzkvye1lnSA" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Hawkeye, Young Avenger</td>
-        <td>Summer's End Jam</td>
+        <td>.guide: Summer's End Jam</td>
         <td>Ken Cockriel</td>
         <td>Red</td>
         <td>Midrange</td>
@@ -298,7 +298,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/8CugAeffWnG8HAzkHehwBA" target="_blank" class="btn-decklist">View</a></td>
         <td>Kediss, Emberclaw Familiar // Malcolm, Keen-Eyed Navigator</td>
-        <td>Summer's End Jam</td>
+        <td>.guide: Summer's End Jam</td>
         <td>Koosh</td>
         <td>Izzet</td>
         <td>Combo</td>
@@ -307,7 +307,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/O3YxZnKWd0GUMwEJJeB8hA" target="_blank" class="btn-decklist">View</a></td>
         <td>Ley Weaver // Lore Weaver</td>
-        <td>Summer's End Jam</td>
+        <td>.guide: Summer's End Jam</td>
         <td>Nicholas Reedy</td>
         <td>Simic</td>
         <td>Combo</td>
@@ -316,7 +316,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/YkTQF0GL7ESmZufjpIcGWQ" target="_blank" class="btn-decklist">View</a></td>
         <td>Zada, Hedron Grinder</td>
-        <td>Summer's End Jam</td>
+        <td>.guide: Summer's End Jam</td>
         <td>Alkadron</td>
         <td>Red</td>
         <td>Combo</td>
@@ -361,7 +361,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/BH7BVBRPKk25Zn3B4xzJsQ" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Guidelight Pathmaker</td>
-        <td>Wanderer's Type Hype 2026</td>
+        <td>Wanderer's Type Hype</td>
         <td>Ginger Persolus</td>
         <td>Azorius</td>
         <td>Combo</td>
@@ -370,7 +370,7 @@ header:
         <tr>
         <td><a href="https://archidekt.com/decks/20914201/sphinx" target="_blank" class="btn-decklist">View</a></td>
         <td>Sphinx of the Guildpact</td>
-        <td>Wanderer's Type Hype 2026</td>
+        <td>Wanderer's Type Hype</td>
         <td>Kevin Levi</td>
         <td>5 Color</td>
         <td>Voltron</td>
@@ -379,7 +379,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/PNPHCzwif0muBVtGAEcO9Q" target="_blank" class="btn-decklist">View</a></td>
         <td>Arabella, Abandoned Doll</td>
-        <td>Wanderer's Type Hype 2026</td>
+        <td>Wanderer's Type Hype</td>
         <td>Combraman</td>
         <td>Boros</td>
         <td>Aggro</td>
@@ -388,7 +388,7 @@ header:
         <tr>
         <td><a href="https://moxfield.com/decks/_S7QWLyR8Ue0WUy5jzodgA" target="_blank" class="btn-decklist">View</a></td>
         <td>Enthusiastic Mechanaut</td>
-        <td>Wanderer's Type Hype 2026</td>
+        <td>Wanderer's Type Hype</td>
         <td>Bernie</td>
         <td>Izzet</td>
         <td>Combo</td>
@@ -503,21 +503,21 @@ header:
         <td data-sort="20260215">2026-02-15</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/WFOkQ_uhmkOsNCKO4mUDTw" target="_blank" class="btn-decklist">View</a></td>
-        <td>Arabella, Abandoned Doll</td>
-        <td>Common Cause X</td>
-        <td>Clay</td>
-        <td>Boros</td>
-        <td>Aggro</td>
-        <td data-sort="20260207">2026-02-07</td>
-    </tr>
-    <tr>
         <td><a href="https://moxfield.com/decks/fJYMP6v2TEG_d_36iCcLgQ" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Akiri, Fearless Voyager</td>
         <td>Common Cause X</td>
         <td>southlakes</td>
         <td>Boros</td>
         <td>Combo</td>
+        <td data-sort="20260207">2026-02-07</td>
+    </tr>
+    <tr>
+        <td><a href="https://moxfield.com/decks/WFOkQ_uhmkOsNCKO4mUDTw" target="_blank" class="btn-decklist">View</a></td>
+        <td>Arabella, Abandoned Doll</td>
+        <td>Common Cause X</td>
+        <td>Clay</td>
+        <td>Boros</td>
+        <td>Aggro</td>
         <td data-sort="20260207">2026-02-07</td>
     </tr>
     <tr>
@@ -541,7 +541,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/Jx4Ih2NFb06eE4W2R54xiQ" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Gretchen Titchwillow</td>
-        <td>Wanderer's League 2025: Invitational</td>
+        <td>Wanderer's League Season I: Invitational</td>
         <td>Dallas Carlson</td>
         <td>Simic</td>
         <td>Combo</td>
@@ -550,7 +550,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/xjdF6BuJP0iYJqPGmG_KFg" target="_blank" class="btn-decklist">View</a></td>
         <td>Wilson, Refined Grizzly // Far Traveler</td>
-        <td>Wanderer's League 2025: Invitational</td>
+        <td>Wanderer's League Season I: Invitational</td>
         <td>Kevin Levi</td>
         <td>Selesnya</td>
         <td>Midrange</td>
@@ -559,7 +559,7 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/qGe_D1DECkyYQhybVLwXww" target="_blank" class="btn-decklist">View</a></td>
         <td>Marauding Mako</td>
-        <td>Wanderer's League 2025: Invitational</td>
+        <td>Wanderer's League Season I: Invitational</td>
         <td>Makaia Busscher</td>
         <td>Red</td>
         <td>Aggro</td>
@@ -568,16 +568,25 @@ header:
     <tr>
         <td><a href="https://moxfield.com/decks/y2XTN83WdEmswOkxMFp89g" target="_blank" class="btn-decklist">View</a></td>
         <td>Ethersworn Sphinx</td>
-        <td>Wanderer's League 2025: Invitational</td>
+        <td>Wanderer's League Season I: Invitational</td>
         <td>Thomas Bryan</td>
         <td>Azorius</td>
         <td>Midrange</td>
         <td data-sort="20260117">2026-01-17</td>
     </tr>
     <tr>
+        <td><a href="https://topdeck.gg/deck/cpdh-commander-clash-2025/RF01KBbpm5h2JMkwqdzbDuLWKo12" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Veteran Beastrider</td>
+        <td>PDH Class of '25</td>
+        <td>Scarecrow1779</td>
+        <td>Selesnya</td>
+        <td>Midrange</td>
+        <td data-sort="20251213">2025-12-13</td>
+    </tr>
+    <tr>
         <td><a href="https://topdeck.gg/deck/cpdh-commander-clash-2025/atJqz3FPb5R4oK7Vnfu67weNTb93" target="_blank" class="btn-decklist">View</a></td>
         <td>Long Feng, Grand Secretariat</td>
-        <td>Commander Clash 2025</td>
+        <td>PDH Class of '25</td>
         <td>myra</td>
         <td>Golgari</td>
         <td>Combo</td>
@@ -586,7 +595,7 @@ header:
     <tr>
         <td><a href="https://topdeck.gg/deck/cpdh-commander-clash-2025/q9Ki57T7fEdJaMPol5rr0e2Znar2" target="_blank" class="btn-decklist">View</a></td>
         <td>Rocketeer Boostbuggy</td>
-        <td>Commander Clash 2025</td>
+        <td>PDH Class of '25</td>
         <td>Alkadron</td>
         <td>Gruul</td>
         <td>Midrange</td>
@@ -595,18 +604,9 @@ header:
     <tr>
         <td><a href="https://topdeck.gg/deck/cpdh-commander-clash-2025/xA5c35JHdoefe1dH5RRJMPIerCG2" target="_blank" class="btn-decklist">View</a></td>
         <td>The Emperor of Palamecia // The Lord Master of Hell</td>
-        <td>Commander Clash 2025</td>
+        <td>PDH Class of '25</td>
         <td>Russell  Harder</td>
         <td>Izzet</td>
-        <td>Midrange</td>
-        <td data-sort="20251213">2025-12-13</td>
-    </tr>
-    <tr>
-        <td><a href="https://topdeck.gg/deck/cpdh-commander-clash-2025/RF01KBbpm5h2JMkwqdzbDuLWKo12" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Veteran Beastrider</td>
-        <td>Commander Clash 2025</td>
-        <td>Scarecrow1779</td>
-        <td>Selesnya</td>
         <td>Midrange</td>
         <td data-sort="20251213">2025-12-13</td>
     </tr>
@@ -674,6 +674,15 @@ header:
         <td data-sort="20251004">2025-10-04</td>
     </tr>
     <tr>
+        <td><a href="https://www.moxfield.com/decks/EQeyjAlsNESZzB6rboqgDg" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Third Path Iconoclast</td>
+        <td>Common Cause IX</td>
+        <td>PapaPauper</td>
+        <td>Izzet</td>
+        <td>Midrange</td>
+        <td data-sort="20250816">2025-08-16</td>
+    </tr>
+    <tr>
         <td><a href="https://moxfield.com/decks/NnC5pANZI0SnuysrAvyOuw" target="_blank" class="btn-decklist">View</a></td>
         <td>Disciple of Deceit</td>
         <td>Common Cause IX</td>
@@ -698,15 +707,6 @@ header:
         <td>BeachBodGod69</td>
         <td>Selesnya</td>
         <td>Voltron</td>
-        <td data-sort="20250816">2025-08-16</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.moxfield.com/decks/EQeyjAlsNESZzB6rboqgDg" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Third Path Iconoclast</td>
-        <td>Common Cause IX</td>
-        <td>PapaPauper</td>
-        <td>Izzet</td>
-        <td>Midrange</td>
         <td data-sort="20250816">2025-08-16</td>
     </tr>
     <tr>
@@ -800,6 +800,15 @@ header:
         <td data-sort="20250316">2025-03-16</td>
     </tr>
     <tr>
+        <td><a href="https://moxfield.com/decks/B0ym6C300UGv3KDQSsMceQ" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Shao Jun</td>
+        <td>Sanctuary PDH VIII</td>
+        <td>Alkadron</td>
+        <td>Izzet</td>
+        <td>Control</td>
+        <td data-sort="20250215">2025-02-15</td>
+    </tr>
+    <tr>
         <td><a href="https://moxfield.com/decks/hSNg0sbuS0mlxLfeE8bUlA" target="_blank" class="btn-decklist">View</a></td>
         <td>Bilbo, Retired Burglar</td>
         <td>Sanctuary PDH VIII</td>
@@ -827,6 +836,15 @@ header:
         <td data-sort="20250215">2025-02-15</td>
     </tr>
     <tr>
+        <td><a href="https://moxfield.com/decks/jWnufsB3SEuXFXfUjszZ3g" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Zada, Hedron Grinder</td>
+        <td>Common Cause VII</td>
+        <td>Stein</td>
+        <td>Red</td>
+        <td>Aggro</td>
+        <td data-sort="20250125">2025-01-25</td>
+    </tr>
+    <tr>
         <td><a href="https://moxfield.com/decks/1LCewKgqSEyu1INcOGAA0A" target="_blank" class="btn-decklist">View</a></td>
         <td>Heartfire Hero</td>
         <td>Common Cause VII</td>
@@ -845,15 +863,6 @@ header:
         <td data-sort="20250125">2025-01-25</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/jWnufsB3SEuXFXfUjszZ3g" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Zada, Hedron Grinder</td>
-        <td>Common Cause VII</td>
-        <td>Stein</td>
-        <td>Red</td>
-        <td>Aggro</td>
-        <td data-sort="20250125">2025-01-25</td>
-    </tr>
-    <tr>
         <td><a href="https://moxfield.com/decks/-67pN4-VfUyLlyVEAF8Hag" target="_blank" class="btn-decklist">View</a></td>
         <td>Trygon Prime</td>
         <td>Dragon Master Games I</td>
@@ -861,6 +870,15 @@ header:
         <td>Simic</td>
         <td>Midrange</td>
         <td data-sort="20241123">2024-11-23</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.moxfield.com/decks/eYZSyMKhK0u5XlNsbnanug" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Hollow Marauder</td>
+        <td>Common Cause VI</td>
+        <td>PapaPauper</td>
+        <td>Black</td>
+        <td>Control</td>
+        <td data-sort="20241109">2024-11-09</td>
     </tr>
     <tr>
         <td><a href="https://moxfield.com/decks/Yr_wtHangUq7Lmhlli4fMw" target="_blank" class="btn-decklist">View</a></td>
@@ -887,15 +905,6 @@ header:
         <td>Brewbear</td>
         <td>Blue</td>
         <td>Voltron</td>
-        <td data-sort="20241109">2024-11-09</td>
-    </tr>
-    <tr>
-        <td><a href="https://www.moxfield.com/decks/eYZSyMKhK0u5XlNsbnanug" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Hollow Marauder</td>
-        <td>Common Cause VI</td>
-        <td>PapaPauper</td>
-        <td>Black</td>
-        <td>Control</td>
         <td data-sort="20241109">2024-11-09</td>
     </tr>
     <tr>
@@ -953,21 +962,21 @@ header:
         <td data-sort="20240831">2024-08-31</td>
     </tr>
     <tr>
-        <td><a href="https://www.moxfield.com/decks/1sDi-9JZoEq9A7HFL4XegA" target="_blank" class="btn-decklist">View</a></td>
-        <td>Risen Reef</td>
-        <td>RIW II</td>
-        <td>Alex MM</td>
-        <td>Simic</td>
-        <td>Midrange</td>
-        <td data-sort="20240727">2024-07-27</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/gt_j26k5Q0CDujwAIi92_A" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Vhal, Candlekeep Researcher // Agent of the Shadow Thieves</td>
         <td>RIW II</td>
         <td>TonisBolognis</td>
         <td>Dimir</td>
         <td>Combo</td>
+        <td data-sort="20240727">2024-07-27</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.moxfield.com/decks/1sDi-9JZoEq9A7HFL4XegA" target="_blank" class="btn-decklist">View</a></td>
+        <td>Risen Reef</td>
+        <td>RIW II</td>
+        <td>Alex MM</td>
+        <td>Simic</td>
+        <td>Midrange</td>
         <td data-sort="20240727">2024-07-27</td>
     </tr>
     <tr>
@@ -978,6 +987,15 @@ header:
         <td>Selesnya</td>
         <td>Midrange</td>
         <td data-sort="20240727">2024-07-27</td>
+    </tr>
+    <tr>
+        <td><a href="https://moxfield.com/decks/n04JVHmojkKKJTU85rjwwQ" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Ley Weaver // Lore Weaver</td>
+        <td>Sanctuary PDH VI</td>
+        <td>GatorbaitTV</td>
+        <td>Simic</td>
+        <td>Combo</td>
+        <td data-sort="20240720">2024-07-20</td>
     </tr>
     <tr>
         <td><a href="https://www.moxfield.com/decks/Pu_fVLvYLUOxUfM6srUkow" target="_blank" class="btn-decklist">View</a></td>
@@ -998,15 +1016,6 @@ header:
         <td data-sort="20240720">2024-07-20</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/n04JVHmojkKKJTU85rjwwQ" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Ley Weaver // Lore Weaver</td>
-        <td>Sanctuary PDH VI</td>
-        <td>GatorbaitTV</td>
-        <td>Simic</td>
-        <td>Combo</td>
-        <td data-sort="20240720">2024-07-20</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/ptDs_HP6mEyOJENDj2mE_A" target="_blank" class="btn-decklist">View</a></td>
         <td>Rilsa Rael, Kingpin</td>
         <td>Sanctuary PDH VI</td>
@@ -1014,6 +1023,15 @@ header:
         <td>Dimir</td>
         <td>Midrange</td>
         <td data-sort="20240720">2024-07-20</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.moxfield.com/decks/fYZKUOMj_EqeNMCvH5leww" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Sphinx Summoner</td>
+        <td>Common Cause IV</td>
+        <td>Lobbert</td>
+        <td>Dimir</td>
+        <td>Combo</td>
+        <td data-sort="20240622">2024-06-22</td>
     </tr>
     <tr>
         <td><a href="https://moxfield.com/decks/IaiX4ShuMUydmcxniMzCUg" target="_blank" class="btn-decklist">View</a></td>
@@ -1034,28 +1052,19 @@ header:
         <td data-sort="20240622">2024-06-22</td>
     </tr>
     <tr>
-        <td><a href="https://www.moxfield.com/decks/fYZKUOMj_EqeNMCvH5leww" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Sphinx Summoner</td>
-        <td>Common Cause IV</td>
-        <td>Lobbert</td>
-        <td>Dimir</td>
+        <td><a href="https://moxfield.com/decks/sxzp3LVZT0mKm_WLaykXuQ" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Gretchen Titchwillow</td>
+        <td>Sanctuary PDH V</td>
+        <td>Xrlylyl</td>
+        <td>Simic</td>
         <td>Combo</td>
-        <td data-sort="20240622">2024-06-22</td>
+        <td data-sort="20240518">2024-05-18</td>
     </tr>
     <tr>
         <td><a href="https://moxfield.com/decks/C2SPUw5rCEGYqyJnQ6nnqw?ut" target="_blank" class="btn-decklist">View</a></td>
         <td>Gretchen Titchwillow</td>
         <td>Sanctuary PDH V</td>
         <td>karnatheon</td>
-        <td>Simic</td>
-        <td>Combo</td>
-        <td data-sort="20240518">2024-05-18</td>
-    </tr>
-    <tr>
-        <td><a href="https://moxfield.com/decks/sxzp3LVZT0mKm_WLaykXuQ" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Gretchen Titchwillow</td>
-        <td>Sanctuary PDH V</td>
-        <td>Xrlylyl</td>
         <td>Simic</td>
         <td>Combo</td>
         <td data-sort="20240518">2024-05-18</td>
@@ -1070,21 +1079,21 @@ header:
         <td data-sort="20240427">2024-04-27</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/LC5EhCv4W0-l34IyF8oxzg" target="_blank" class="btn-decklist">View</a></td>
-        <td>Gretchen Titchwillow</td>
-        <td>Riches to Rags IV</td>
-        <td>William S</td>
-        <td>Simic</td>
-        <td>Combo</td>
-        <td data-sort="20240407">2024-04-07</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/8XK59D5RmUKlgrK_H4EkcA" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Patchwork Automaton</td>
         <td>Riches to Rags IV</td>
         <td>Kevin R</td>
         <td>Colorless</td>
         <td>Voltron</td>
+        <td data-sort="20240407">2024-04-07</td>
+    </tr>
+    <tr>
+        <td><a href="https://moxfield.com/decks/LC5EhCv4W0-l34IyF8oxzg" target="_blank" class="btn-decklist">View</a></td>
+        <td>Gretchen Titchwillow</td>
+        <td>Riches to Rags IV</td>
+        <td>William S</td>
+        <td>Simic</td>
+        <td>Combo</td>
         <td data-sort="20240407">2024-04-07</td>
     </tr>
     <tr>
@@ -1106,20 +1115,20 @@ header:
         <td data-sort="20240323">2024-03-23</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/S134dNSTy0SiFND5610K2Q" target="_blank" class="btn-decklist">View</a></td>
-        <td>Gretchen Titchwillow</td>
-        <td>Sanctuary PDH IV</td>
-        <td>BrayBu</td>
-        <td>Simic</td>
-        <td>Combo</td>
-        <td data-sort="20240316">2024-03-16</td>
-    </tr>
-    <tr>
         <td><a href="https://moxfield.com/decks/j1S3GhgWPkixFyvOXYYBVA" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Kediss, Emberclaw Familiar // Malcolm, Keen-Eyed Navigator</td>
         <td>Sanctuary PDH IV</td>
         <td>Ankylosaur</td>
         <td>Izzet</td>
+        <td>Combo</td>
+        <td data-sort="20240316">2024-03-16</td>
+    </tr>
+    <tr>
+        <td><a href="https://moxfield.com/decks/S134dNSTy0SiFND5610K2Q" target="_blank" class="btn-decklist">View</a></td>
+        <td>Gretchen Titchwillow</td>
+        <td>Sanctuary PDH IV</td>
+        <td>BrayBu</td>
+        <td>Simic</td>
         <td>Combo</td>
         <td data-sort="20240316">2024-03-16</td>
     </tr>
@@ -1160,6 +1169,15 @@ header:
         <td data-sort="20231221">2023-12-21</td>
     </tr>
     <tr>
+        <td><a href="https://www.moxfield.com/decks/ufYjl-QfH0uvY-EugYNhAg" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Loyal Apprentice</td>
+        <td>Common Cause I</td>
+        <td>Obstinate</td>
+        <td>Red</td>
+        <td>Aggro</td>
+        <td data-sort="20231111">2023-11-11</td>
+    </tr>
+    <tr>
         <td><a href="https://www.moxfield.com/decks/an986JYA4ESWsy5iCtty1Q" target="_blank" class="btn-decklist">View</a></td>
         <td>Cadira, Caller of the Small</td>
         <td>Common Cause I</td>
@@ -1178,15 +1196,6 @@ header:
         <td data-sort="20231111">2023-11-11</td>
     </tr>
     <tr>
-        <td><a href="https://www.moxfield.com/decks/ufYjl-QfH0uvY-EugYNhAg" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Loyal Apprentice</td>
-        <td>Common Cause I</td>
-        <td>Obstinate</td>
-        <td>Red</td>
-        <td>Aggro</td>
-        <td data-sort="20231111">2023-11-11</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/ADy_WV-dlE2BVObDpDZBOQ" target="_blank" class="btn-decklist">View</a></td>
         <td>Teshar, Ancestor’s Apostle</td>
         <td>Common Cause I</td>
@@ -1194,6 +1203,15 @@ header:
         <td>White</td>
         <td>Combo</td>
         <td data-sort="20231111">2023-11-11</td>
+    </tr>
+    <tr>
+        <td><a href="https://moxfield.com/decks/oXbkSrbw1kKMnHJDnhNF3g" target="_blank" class="btn-decklist">View</a></td>
+        <td>👑 Kediss, Emberclaw Familiar // Malcolm, Keen-Eyed Navigator</td>
+        <td>Sanctuary PDH III</td>
+        <td>GatorbaitTV</td>
+        <td>Izzet</td>
+        <td>Combo</td>
+        <td data-sort="20231104">2023-11-04</td>
     </tr>
     <tr>
         <td><a href="https://moxfield.com/decks/gobW0aiqQUGidavyGyw7_Q" target="_blank" class="btn-decklist">View</a></td>
@@ -1214,15 +1232,6 @@ header:
         <td data-sort="20231104">2023-11-04</td>
     </tr>
     <tr>
-        <td><a href="https://moxfield.com/decks/oXbkSrbw1kKMnHJDnhNF3g" target="_blank" class="btn-decklist">View</a></td>
-        <td>👑 Kediss, Emberclaw Familiar // Malcolm, Keen-Eyed Navigator</td>
-        <td>Sanctuary PDH III</td>
-        <td>GatorbaitTV</td>
-        <td>Izzet</td>
-        <td>Combo</td>
-        <td data-sort="20231104">2023-11-04</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/SaKWDQYvmE6iEsHJ_WJzpg" target="_blank" class="btn-decklist">View</a></td>
         <td>Satyr Enchanter</td>
         <td>Sanctuary PDH III</td>
@@ -1232,21 +1241,21 @@ header:
         <td data-sort="20231104">2023-11-04</td>
     </tr>
     <tr>
-        <td><a href="https://www.moxfield.com/decks/ONYzU8zGnE-vGql05-3KqQ" target="_blank" class="btn-decklist">View</a></td>
-        <td>Erinis, Gloom Stalker // Street Urchin</td>
-        <td>RIW I</td>
-        <td>Ankylosaur</td>
-        <td>Gruul</td>
-        <td>Control</td>
-        <td data-sort="20230624">2023-06-24</td>
-    </tr>
-    <tr>
         <td><a href="https://www.moxfield.com/decks/mkvjgoEQwEanpo6EdAwuqQ" target="_blank" class="btn-decklist">View</a></td>
         <td>👑 Sprite Dragon</td>
         <td>RIW I</td>
         <td>Jackson S</td>
         <td>Izzet</td>
         <td>Voltron</td>
+        <td data-sort="20230624">2023-06-24</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.moxfield.com/decks/ONYzU8zGnE-vGql05-3KqQ" target="_blank" class="btn-decklist">View</a></td>
+        <td>Erinis, Gloom Stalker // Street Urchin</td>
+        <td>RIW I</td>
+        <td>Ankylosaur</td>
+        <td>Gruul</td>
+        <td>Control</td>
         <td data-sort="20230624">2023-06-24</td>
     </tr>
     <tr>
